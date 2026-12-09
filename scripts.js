@@ -90,6 +90,22 @@ const projects = [
 },
 {
   type: "data",
+  title: "Bicycle and pedestrian plan for Eakins Oval and Fairmount",
+  context: "Philadelphia · Group planning project",
+  text:
+    "Mapped census-tract walking and cycling commute shares using American " +
+    "Community Survey data. Used crash patterns and site observations to " +
+    "propose protected bike routes, accessible crossings, and improvements " +
+    "at five intersections. The plan proposed converting Spring Garden " +
+    "Tunnel to a cycling connection and outlined how to evaluate safety " +
+    "and travel behavior.",
+  label: "GIS · Street safety · Urban planning",
+  url: "doc/pedestrian and bicycle plan.pdf",
+  link: "Read project report",
+  image: "images/biking.png"
+},
+{
+  type: "data",
   title: "Spatial housing-price prediction in Boulder County",
   context: "UPenn · Coursework project",
   text:
